@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  border-radius: 15px;
+  background-color: rgb(99, 4, 56);
+  display: flex;
+  box-shadow: 0 14px 5px #979393;
+  width: 500px;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+h1 {
+  color: white;
+}
+
+#item {
+  width: 200px;
+  height: 40px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  padding-left: 10px;
+}
+
+button {
+  color: #fff;
+  width: 100px;
+  height: 40px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: rgb(12, 245, 4);
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ccc;
+  color: #fff;
+}
+
+th {
+  background-color: rgb(3, 110, 110);
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+tr:nth-child(odd) {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.item-riscado{
+  text-decoration: line-through;
+}
